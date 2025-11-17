@@ -1,0 +1,46 @@
+:root {
+  /* Color styles */
+  --color--text--text-primary: rgba(204, 0, 255, 1);
+  --color--text--text-secondary: rgba(170, 141, 180, 1);
+  --color--bg--default: rgb(222, 210, 48);
+  --color--bg--surface: rgba(253, 213, 255, 1);
+  --color--bt--main: rgb(105, 190, 247);
+  --color--bt--main-hover: rgb(79, 143, 185);
+
+  /* Text-size styles */
+  --text--heading--h1: 62px;
+  --text--heading--h2: 42px;
+  --text--body--regular: 24px;
+  --text--body--smaill: 16px;
+
+  /* Effect styles */
+  --effect--shodow--large: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  /* 간격 */
+  --spacing--large : 30px;
+
+  --spacing--medium :20px;
+  --spacing--small :10px;
+
+
+
+}
+h1{
+    font-size: var(--text--heading--h1);
+    background-color: var(--color--bg--default);
+}
+h2{
+    font-size: var(--text--body--smaill);
+    color: var(--color--text--text-primary);
+}
+p{
+padding: var(--spacing--large);
+background-color: var(--color--bg--surface);
+border-radius: var(--spacing--small);
+margin: var(--spacing--large);
+line-height: var(--text--heading--h2);
+
+}
+.aa{
+    font-size: var(--spacing--medium);
+    border-radius: 10px;
+}

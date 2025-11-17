@@ -1,0 +1,73 @@
+@charset "utf-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 10px;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #333;
+}
+h1 {
+  font-size: 3rem;
+}
+/* 비주얼스와퍼 */
+.visualSwiper {
+  position: relative;
+  width: 100%;
+}
+.visualSwiper .swiper-slide {
+  width: 100%;
+}
+.visualSwiper .swiper-slide img {
+  width: 100%;
+}
+.visual-sw-txt {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 3%;
+  font-size: 2rem;
+}
+.mo-img {
+  display: none;
+}
+/* 상품스와퍼 */
+.itemSwiper{
+    position: relative;
+    width: 90%;
+    max-width: 1200px;
+}
+.itemSwiper .swiper-slide{
+    width: 100%;
+}
+.itemSwiper .swiper-slide img{
+    width: 100%;
+}
+/* 반응형 */
+@media (max-width: 768px) {
+  html {
+    font-size: 8px;
+  }
+}
+@media (max-width: 390px) {
+  .web-img {
+    display: none;
+  }
+  html {
+    font-size: 6px;
+  }
+  .mo-img {
+    display: block;
+  }
+}

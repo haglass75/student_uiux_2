@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        .clearfix::after{
+            content: "";
+            display: block;
+            clear: both;
+        }
+      .container {
+        background-color: antiquewhite;
+        width: 300px;
+      }
+      .box{
+        float: left;
+        width: 100px;
+        height: 100px;
+      }
+      .red-box{
+        background-color: red;
+      }
+      .blue-box{
+        background-color: rgb(0, 42, 255);
+      }
+      p{
+        background-color: aqua;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>float 문제 해결</h2>
+    <div class="container clearfix">
+      <div class="box red-box"></div>
+      <div class="box blue-box"></div>
+    </div>
+    <p>여기 다른 영역입니다.</p>
+  </body>
+</html>

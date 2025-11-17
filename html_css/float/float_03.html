@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>float3</title>
+    <style>
+        .container{
+            width: 400px;
+            padding: 1rem;
+            background-color: bisque;
+           
+        }
+        .container::after{
+            content: "";
+            display: block;
+            clear: both;
+        }
+        .box{
+            float: left;
+            clear: both;
+            width: 100px;
+            height: 100px;
+            border: 1px solid #333;
+        }
+        .red-box{
+            background-color: red;
+        }
+        .blue-box{
+            background-color: rgb(13, 0, 255);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box red-box"></div>
+        <div class="box blue-box"></div>
+    </div>
+</body>
+</html>

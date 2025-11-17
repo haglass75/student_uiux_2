@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position-1예제</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            position: relative;
+        }
+        #wrap{
+            width: 600px;
+            height: 600px;
+            position: absolute;
+            top: 250px;
+            left: 550px;
+            background-color: aqua;
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: aliceblue;
+        }
+        .box1{
+          position: absolute;
+          top: 0;
+          left: 0;
+        }
+        .box2{
+          position: absolute;
+          top: 0;
+          right:0;
+        }
+        .box3{
+          position: absolute;
+          bottom: 0;
+          right:0;
+        }
+        .box4{
+          position: absolute;
+          bottom: 0;
+          left:0;
+
+        }
+        .box5{
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50% );
+        }
+    </style>
+</head>
+<body>
+    <div id="wrap">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+        <div class="box box4">4</div>
+        <div class="box box5">5</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>flex박스 예제</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: aquamarine;
+        border: 1px solid #333;
+      }
+      .box1 {
+        background-color: blueviolet;
+      }
+      .box2 {
+        background-color: rgb(43, 226, 186);
+      }
+      .box3 {
+        background-color: rgb(166, 185, 236);
+      }
+      .container {
+        display: flex;
+        width: 500px;
+        justify-content: space-around;
+        padding: 20px 0;
+        background-color: bisque;
+      }
+      /* 카드형식 */
+      .card-container {
+        width: 700px;
+        display: flex;
+        justify-content: space-around;
+        background-color: blue;
+        margin: 50px auto;
+        padding: 15px 0;
+      }
+      .card {
+        width: 200px;
+        background-color: antiquewhite;
+        border: 1px solid #333;
+        padding: 10px;
+        text-align: center;
+      }
+      .card > img {
+        width: 100%;
+      }
+
+      .logo-container {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+      .logo-container > span {
+        background-color: rgb(230, 135, 244);
+      }
+      .card-p > p{
+        background-color: chartreuse;
+        margin: 5px 0;
+        text-align: left;
+        padding: 2px 0 0 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box box1">박스 1</div>
+      <div class="box box2">박스 2</div>
+      <div class="box box3">박스 3</div>
+    </div>
+    <!-- 카드형식 -->
+    <div class="card-container">
+      <div class="card">
+        <img src="logo.png" alt="병아리" />
+        <div class="logo-container">
+          <span>로고</span>
+          <span>로고1</span>
+          <span>로고2</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="logo.png" alt="병아리" />
+        <div class="card-p">
+          <p>로고</p>
+          <p>로고</p>
+          <p>로고</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="logo.png" alt="병아리" />
+        <span>로고</span>
+      </div>
+    </div>
+  </body>
+</html>

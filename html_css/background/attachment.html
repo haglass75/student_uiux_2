@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>attachment속성</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .area {
+        width: 100%;
+        background-color: aquamarine;
+        height: 1000px;
+      }
+      #area1 {
+        background: url("images/bg1.jpg") no-repeat center;
+        background-size: cover;
+      }
+      #area2 {
+        background: url("images/bg2.jpg") no-repeat center / cover fixed;
+        /* background-size: cover; */
+        /* background-attachment: fixed; */
+      }
+      #area3 {
+        background: url("images/bg3.jpg") no-repeat center / cover;
+        /* background-size: cover; */
+      }
+      #area4 {
+        background: url("images/bg4.jpg") no-repeat center;
+        background-size: cover;
+        background-attachment: fixed;
+      }
+      #area5 {
+        background: url("images/bg5.jpg") no-repeat center;
+        background-size: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="area" id="area1">1</div>
+    <div class="area" id="area2">2</div>
+    <div class="area" id="area3">3</div>
+    <div class="area" id="area4">4</div>
+    <div class="area" id="area5">5</div>
+  </body>
+</html>

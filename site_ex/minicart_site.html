@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .product-wrap {
+        margin: 50px;
+        width: 60%;
+        min-width: 200px;
+        display: grid;
+        gap: 15px;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        padding: 10px;
+      }
+      .product {
+        padding: 10px;
+        border: 2px solid #ccc;
+        border-radius: 10px;
+        background-color: aliceblue;
+      }
+      button {
+        background: tomato;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      #cart {
+        max-width: 400px;
+        margin-top: 20px;
+        padding: 15px;
+        border: 2px dashed #666;
+        border-radius: 10px;
+        min-height: 50px;
+      }
+      #total {
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🍒 쇼핑몰</h1>
+    <div class="product-wrap">
+      <div class="product">
+        <p>사과 1개 : 1,000원</p>
+        <p>재고 : 5개</p>
+        <button
+          class="addBtn"
+          data-price="1000"
+          data-name="사과"
+          data-stock="5"
+          data-initial-stock="5">
+          담기
+        </button>
+      </div>
+      <div class="product">
+        <p>바나나 1개 : 1500원</p>
+        <p>재고 : 3개</p>
+        <button
+          class="addBtn"
+          data-price="1500"
+          data-name="바나나"
+          data-stock="3"
+          data-initial-stock="3">
+          담기
+        </button>
+      </div>
+
+      <div class="product">
+        <p>딸기 1팩 : 3000원</p>
+        <p>재고 : 2개</p>
+        <button
+          class="addBtn"
+          data-price="3000"
+          data-name="딸기"
+          data-stock="2"
+          data-initial-stock="2">
+          담기
+        </button>
+      </div>
+    </div>
+    <button id="resetBtn">🧹 초기화</button>
+
+    <div id="cart"><strong>🛒 장바구니:</strong></div>
+
+    <p id="total">총 합계 : 0원</p>
+    <script>
+      let totalPrice = 0;
+      const buttons = document.querySelectorAll(".addBtn");
+      const totalBox = document.querySelector("#total");
+      const resetBtn = document.querySelector("#resetBtn");
+      const cartBox = document.querySelector("#cart");
+      buttons.forEach((btn) => {
+        // console.log(btn);
+        btn.addEventListener("click", function () {
+          let itemPrice = parseInt(btn.dataset.price);
+          // console.log(itemPrice);
+          let itemName = btn.dataset.name;
+          let stock = parseInt(btn.dataset.stock);
+
+          console.log(stock);
+          if (stock <= 0) {
+            alert(`${itemName} 재고가 부족합니다!`);
+            return;
+          }
+
+          // 합계 누적
+          totalPrice += itemPrice;
+          totalBox.innerText = `총 합계 : ${totalPrice.toLocaleString()}원`;
+          // 장바구니 추가
+          const itemP = document.createElement("p");
+          itemP.textContent = `${itemName} : ${itemPrice}원`;
+          cartBox.append(itemP);
+          // 재고 차감
+          btn.dataset.stock = stock - 1;
+          //   화면에 표시된 재고 업데이트
+          // closest() 요소 자신부터 시작해서 조상 요소를 거슬러 올라가며 특정선택자와 일치하는 가장가까운 요소를 찾는 메서드
+          const stockP = btn
+            .closest(".product")
+            .querySelector("p:nth-of-type(2)");
+          console.log(stockP);
+          stockP.innerText = `재고 : ${btn.dataset.stock}개`;
+        });
+      });
+      //   초기화 버튼
+      resetBtn.addEventListener("click", function () {
+        console.log("click");
+
+        totalPrice = 0;
+        totalBox.innerText = `총 합계 : ${totalPrice.toLocaleString()}`;
+        // totalBox.innerText = `총 합계 : 0원`
+        cartBox.innerHTML = `<strong>🛒 장바구니:</strong>`;
+
+        // 재고 초기화
+        buttons.forEach((btn) => {
+          // 각버튼에 저장된 초기 재고값을 다시 현재 재고 설정
+          console.log(btn);
+          console.log(btn.dataset.initialStock);
+          let initialStock = parseInt(btn.dataset.initialStock);
+          btn.dataset.stock = initialStock;
+          console.log(initialStock);
+          
+          const stockP = btn
+            .closest(".product")
+            .querySelector("p:nth-of-type(2)");
+
+          stockP.innerText = `재고 : ${btn.dataset.stock}개`;
+        });
+      });
+    </script>
+  </body>
+</html>

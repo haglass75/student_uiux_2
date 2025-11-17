@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css" />
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>날짜 선택 기록하기</h1>
+    </header>
+    <div class="container">
+      <div class="card">
+        <h2>날짜 선택 및 기록</h2>
+        <form class="date-form" id="dateForm" name="dateForm">
+          <!-- 날짜선택 -->
+          <label for="date">날짜 선택:</label>
+          <input type="date" id="date" required />
+          <!-- 글작성 -->
+          <label for="content">글작성:</label>
+          <textarea
+            name="content"
+            id="content"
+            placeholder="오늘의 메모"></textarea>
+          <!-- 상태 이모지 -->
+          <label for="status">상태 이모지 선택:</label>
+          <select name="status" id="status">
+            <option value="😀">😀 행복</option>
+            <option value="😐">😐 보통</option>
+            <option value="😥">😥 슬픔</option>
+            <option value="😡">😡 화남</option>
+          </select>
+          <button type="submit">기록하기</button>
+        </form>
+        <div class="log" id="log">
+          <!-- js출력 -기록목록 -->
+           
+
+
+
+        </div>
+        <div class="allClear">
+          <button type="button" id="allClear">전체 삭제</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

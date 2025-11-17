@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/open.js"></script>
+    <style>
+      #popup {
+        background-color: rgba(0, 0, 0, 0.5);
+        padding: 10px;
+        width: 50%;
+        display: none;
+      }
+      .popup_content {
+        background-color: #fff;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="openBtn">팝업 열기</button>
+    <div id="popup">
+      <div class="popup_content">
+        <p>팝업내용이 들어 있어요!!</p>
+        <button id="closeBtn">닫기</button>
+      </div>
+    </div>
+  </body>
+</html>

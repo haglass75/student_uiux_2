@@ -1,0 +1,20 @@
+@import "_variables";
+@import "_button";
+// 변수
+.title {
+  color: $sub-color;
+}
+.btn {
+  padding: 20px 20px;
+
+  color: #fff;
+  &.primary {
+    background-color: $main-color;
+  }
+  &:hover {
+    background-color: $primary-hover;
+  }
+}
+// .btn.primary{
+//     background-color: $primary;
+// }

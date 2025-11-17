@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .grid-container {
+        display: grid;
+       grid-template-columns: 100px 100px 100px;
+       grid-template-rows: 100px 100px 100px;
+       background-color: rgb(232, 208, 255);
+      }
+      .grid-item:nth-child(1){
+        grid-column-start: 1;
+        grid-column-end: 3;
+        background-color: antiquewhite;
+      }
+      .grid-item:nth-child(2){
+        grid-column-start: 3;
+        grid-column-end: 4;
+        background-color: rgb(223, 155, 65);
+      }
+      .grid-item:nth-child(3){
+        grid-row-start: 2;
+        grid-row-end: 4;
+        background-color: rgb(131, 223, 65);
+      }
+      .grid-item:nth-child(4){
+        grid-column-start: 2;
+        grid-column-end: 4;
+        /* grid-row-start: 2;
+        grid-row-end: 4; */
+        background-color: rgb(65, 81, 223);
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="grid-item">1</div>
+      <div class="grid-item">2</div>
+      <div class="grid-item">3</div>
+      <div class="grid-item">4</div>
+    </div>
+  </body>
+</html>

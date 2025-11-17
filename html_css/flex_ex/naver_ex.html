@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>네이버 예제</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .naver-wrap {
+        width: 420px;
+        padding: 21px 20px 18px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 8px;
+        margin: 100px auto;
+        text-align: center;
+        box-shadow: 0 0 0 1px #e3e5e8, 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+      }
+      .desc {
+        font-size: 14.7px;
+      }
+      button {
+        font-size: 12px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        margin-top: 13px;
+        padding: 17px 0;
+        border: 1px solid rgba(0, 0, 0, 0.06);
+        border-radius: 4px;
+        background-color: #03c75a;
+        box-shadow: 0 2px 4px 0 rgba(3, 199, 90, 0.12);
+        text-decoration: none;
+        color: #fff;
+      }
+      button > span {
+        font-size: 20px;
+        font-weight: bold;
+      }
+      a {
+        color: #606060;
+        text-decoration: none;
+      }
+      .login {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        margin-top: 16px;
+      }
+      .line {
+        width: 1px;
+        height: 12px;
+        background-color: #d3d5d7;
+        margin-top: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="naver-wrap">
+      <!-- 내용 -->
+      <p class="desc">네이버를 더 안전하고 편리하게 이용하세요</p>
+      <!-- 버튼 -->
+      <button><span>NAVER</span> 로그인</button>
+      <!-- 회원가입 -->
+      <div class="login">
+        <a href="#">아이디 찾기</a> <span class="line"></span>
+        <a href="#">비밀번호 찾기</a> <span class="line"></span>
+        <a href="#">회원가입</a>
+      </div>
+    </div>
+  </body>
+</html>

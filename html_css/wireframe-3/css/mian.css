@@ -1,0 +1,165 @@
+@charset "utf-8";
+/*공통영역*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+.wrap {
+  width: 100%;
+}
+/* 상단 */
+.top {
+  display: flex;
+  width: 100%;
+  height: 800px;
+  background-color: antiquewhite;
+}
+/* 헤더 */
+.header {
+  width: 200px;
+  height: 100%;
+  background-color: blue;
+}
+/* 로고 */
+h1 {
+  width: 100%;
+  /* height: 80px; */
+  line-height: 80px;
+  text-align: center;
+  background-color: aliceblue;
+}
+/* 메뉴 */
+nav {
+  /* width: 100%; */
+  height: calc(800px - 80px);
+  padding: 20px 10px;
+  background-color: rgb(225, 221, 255);
+}
+.nav {
+  background-color: rgb(85, 171, 171);
+}
+.nav > li {
+  padding: 10px;
+}
+.nav > li:nth-child(2n + 1) {
+  background-color: blue;
+}
+/* 콘텐츠 */
+.contents {
+  width: 400px;
+  height: 100%;
+  background-color: blueviolet;
+}
+/* 공지사항 */
+.notice,
+.gallery {
+  width: 100%;
+  height: 300px;
+  padding: 30px 10px 10px 10px;
+  background-color: bisque;
+}
+/* .notice > ul > li {
+
+} */
+.notice-list {
+  margin-top: 20px;
+}
+.notice-list > li {
+  padding: 10px;
+  border-bottom: 1px solid #463737;
+  background-color: aliceblue;
+}
+/* 갤러리 */
+.gallery {
+  background-color: rgb(160, 160, 195);
+}
+.gallery-list {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  /* background-color: aquamarine; */
+}
+.gallery-list > li {
+  width: calc(100% / 2);
+  /* background-color: pink; */
+}
+.gallery-list > li > img {
+  width: 100%;
+  height: 120px;
+}
+.gallery-list > li > p {
+  padding: 10px 0;
+}
+/* 링크 */
+.link {
+  width: 100%;
+  height: 200px;
+  padding: 10px;
+  background-color: rgb(249, 182, 101);
+}
+.link-list {
+  text-align: center;
+  display: flex;
+  gap: 10px;
+  margin-top: 50px;
+  /* background-color: brown; */
+}
+.link-list > li {
+  position: relative;
+  width: calc(100% / 4);
+}
+
+.link-list > li > img {
+  width: 100%;
+}
+/* 베너 */
+.banner {
+  position: relative;
+  width: calc(100vw - 200px - 400px);
+  height: 100%;
+  background-color: brown;
+  color: #fff;
+}
+.banner > img {
+  width: 100%;
+  height: 100%;
+}
+.banner-txt {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 20px 30px;
+}
+/* 하단 */
+.footer {
+  display: flex;
+  width: 100%;
+  height: 100px;
+  background-color: #333;
+}
+/* 하단로고 */
+.footer-logo {
+  width: 200px;
+  height: 100%;
+  background-color: aquamarine;
+}
+/* 카피라이터 */
+.copy {
+  /* width: 1000px; 브라우저너비에 반응하지 않는다 */
+  width: calc(100vw - 200px - 200px);
+  height: 100%;
+  background-color: rgb(83, 215, 215);
+}
+/* 패밀리사이트 */
+.family {
+  width: 200px;
+  height: 100%;
+  background-color: rgb(255, 127, 244);
+}

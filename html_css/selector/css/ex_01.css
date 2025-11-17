@@ -1,0 +1,31 @@
+@charset "utf-8";
+/* #title{
+    color: red;
+}
+p{
+    color: red;
+}
+.red{
+    color: red;
+} */
+p,
+#title,
+.red {
+  color: red;
+}
+.box {
+  background-color: antiquewhite;
+}
+.box > p {
+  color: aqua;
+}
+
+.box2 {
+  background-color: #57eaea;
+}
+.box2 > p {
+  background-color: rgb(59, 150, 230);
+}
+.box2 p{
+    background-color: blue;
+}

@@ -1,0 +1,54 @@
+@charset "utf-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* 전체레이아웃 */
+.wrap {
+  width: 100%;
+  background-color: antiquewhite;
+}
+/* 상단 */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px 20px;
+  background-color: rgb(207, 209, 248);
+  color: #fff;
+}
+nav {
+  display: flex;
+  gap: 10px;
+}
+nav a {
+  color: #fff;
+}
+/* 메인 */
+/* .main{
+    width: 100%;
+    background-color: chartreuse;
+} */
+.card-list {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 20px;
+  background-color: burlywood;
+}
+.card {
+  width: 200px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  background-color: #f2f2f2;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+/* 하단 */
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}

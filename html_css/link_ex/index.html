@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가상 클래스 선택자</title>
+    <style>
+        a:link{
+            color: green;
+        }
+        a:visited{
+            color: pink;
+        }
+        a{
+           padding: 10px 20px;
+             border: 2px solid transparent;
+        }
+        a:hover{
+            text-decoration: none;
+            color: cadetblue;
+            background-color: red;
+           border: 2px solid #333;
+        }
+        .btn{
+            background-color: aquamarine;
+            border: none;
+            border-radius: 5px;
+            padding: 5px 20px;
+        }
+        .btn:hover{
+            background-color: rgb(76, 247, 190);
+            /* color: #fff; */
+            cursor: pointer;
+        }
+        .btn:active{
+            background-color: blueviolet;
+        }
+        input:focus{
+            color: red;
+        }
+        input:checked + label{
+            color: red;
+        }
+        input:disabled , button:disabled{
+            background-color: blueviolet;
+        }
+        input:enabled{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <a href="https://www.naver.com/">네이버</a>
+    <a href="https://www.naver.com/">유튜브</a>
+    <a href="#">안녕</a>
+    <button class="btn">active</button>
+    <hr>
+    <input type="text">
+    <input type="checkbox" id="userId">
+    <label for="userId">아이디</label>
+    <hr>
+    <input type="text" disabled>
+    <button disabled>버튼</button>
+</body>
+</html>

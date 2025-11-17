@@ -1,0 +1,100 @@
+@charset "utf-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+}
+:root {
+  --primary-color: #4caf50;
+  --primary-hover-color: #05950a;
+  --secondary-color: #ff9800;
+  --bg-color: #f4f4f4;
+  --text-white-color: #fff;
+  --text-color: #333;
+  --font-family: "Segoe UI", sans-serif;
+  /* 간결 */
+
+  --spacing-XL: 50px;
+  --spacing-large: 18px;
+  --spacing-m: 16px;
+  --spacing-s: 8px;
+}
+body {
+  background-color: var(--bg-color);
+  font-family: var(--font-family);
+  color: var(--text-color);
+}
+header {
+  background-color: var(--primary-color);
+  color: var(--text-white-color);
+  padding: var(--spacing-large);
+  text-align: center;
+}
+.container {
+  width: 50%;
+  max-width: 500px;
+  min-width: 320px;
+  margin: var(--spacing-XL) auto;
+}
+.card {
+  background-color: var(--text-white-color);
+  padding: var(--spacing-large);
+  border-radius: var(--spacing-s);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.container h2 {
+  color: var(--secondary-color);
+}
+#dateForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: var(--spacing-large);
+}
+.container input,
+textarea,
+select,
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+.container button {
+  background-color: var(--primary-color);
+  color: var(--text-white-color);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.container button:hover{
+    background-color: var(--primary-hover-color);
+}
+.log{
+    background-color: var(--bg-color);
+    padding: var(--spacing-large);
+    margin-top: var(--spacing-s);
+  
+}
+.txt{
+     margin-bottom: var(--spacing-s);
+     background-color: var(--text-white-color);
+     padding: 10px;
+   
+
+}
+#allClear{
+    background-color: var(--secondary-color);
+    margin-top: var(--spacing-s);
+    margin-left: auto;
+    display: block;
+
+}
+.del-btn{
+    padding: 2px;
+    font-size: 12px;
+    border-radius: 5px;
+    background-color: tomato !important;
+    margin-left: auto;
+    display: block;
+}

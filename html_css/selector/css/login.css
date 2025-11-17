@@ -1,0 +1,87 @@
+@charset "ustf-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+  font-size: 20px;
+}
+form{
+    width: 350px;
+    margin:300px auto;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #5f5f5f;
+    color: red;
+    margin-bottom: 100px;
+}
+fieldset{
+  width: 100%;
+  border: none;
+}
+legend{
+  display: none;
+}
+button,input{
+  width: 100%;
+}
+button{
+  padding: 15px;
+  /* font-variant: small-caps; */
+  text-transform: lowercase;
+  text-transform: uppercase;
+  text-transform: capitalize;
+
+}
+p{
+  margin:25px 0;
+}
+input{
+  padding: 15px;
+  border: none;
+  background-color: #efefef;
+  margin-bottom: 15px;
+}
+/* 구글 로그인 버큰 */
+.googleBtn{
+  background-color: #fff;
+}
+/* 일반 로그인 버튼 */
+.loginBtn{
+  background-color: #dc5858;
+  color: #fff;
+  font-weight: bold;
+}
+a{
+  text-decoration: none;
+  color: #333;
+  margin-top: 25px;
+  display: block;
+  font-size: 1.5rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: italic;
+}
+.box{
+  width: 100px;
+  height: 100px;
+  background-color: pink;
+}
+.box1{
+width: 20vw;
+  height: 100px;
+  font-size: 40px;
+  /* background-color: rgb(226, 42, 72); */
+  background-color: rgba(234, 225, 108,0.5);
+}
+.sub{
+  /* font-size: 80%; */
+  font-size: 2em;
+}
+.depth{
+  /* font-size: 80%; */
+  font-size: 3em;
+}
+i{
+  font-style: normal;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>nth-of-type(n)</title>
+    <style>
+      p:nth-of-type(2) {
+        color: red;
+      }
+      span:nth-of-type(2) {
+        color: rgb(0, 255, 68);
+      }
+      p:nth-last-of-type(2) {
+        background-color: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <p>lorem 0</p>
+    <hr />
+    <div>
+      <p>lorem 1</p>
+      <span>span 1</span>
+      <p>lorem 2</p>
+    </div>
+    <hr />
+    <div>
+      <p>lorem 3</p>
+      <span>span 2</span>
+      <span>span 3</span>
+      <p>lorem 4</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+// @import "./variables";
+@use "./variables" as *;
+@use "sass:color";
+.btn {
+  display: inline-block;
+  margin: 5px 10px 5px 0;
+  padding: 8px 14px;
+  background: $main-color;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.2s;
+
+  &:hover {
+    //    background:darken($main-color , 20%) ;
+    background: color.adjust($main-color, $lightness: -10%);
+  }
+  &.del {
+    background-color: red;
+    &:hover {
+      //    background:darken($main-color , 20%) ;
+      background: color.adjust($del-color, $lightness: -10%);
+    }
+  }
+}

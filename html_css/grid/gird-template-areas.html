@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .grid-container {
+        display: grid;
+        grid-template-areas:
+          "header header header"
+          "sidebar content content"
+          "footer footer footer";
+      }
+      #header{
+        grid-area: header;
+        background-color: aquamarine;
+      }
+      #sidebar{
+        grid-area: sidebar;
+        background-color: rgb(251, 255, 127);
+      }
+      #content{
+        grid-area: content;
+        background-color: rgb(236, 127, 255);
+      }
+      #footer{
+        grid-area: footer;
+        background-color: rgb(127, 133, 255);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid-container">
+      <p id="header" class="grid-item">header</p>
+      <p id="sidebar" class="grid-item">sidebar</p>
+      <p id="content" class="grid-item">content</p>
+      <p id="footer" class="grid-item">footer</p>
+    </div>
+  </body>
+</html>

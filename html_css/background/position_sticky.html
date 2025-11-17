@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sticky</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        height: 1500px;
+      }
+      .wrap {
+        position: relative;
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+     
+      }
+      .sidebar {
+        position: sticky;
+        top: 0;
+        padding: 10px;
+        width: 300px;
+        background-color: aquamarine;
+      }
+      .contents {
+        width: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="sidebar">사이드바 메뉴</div>
+      <div class="contents">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo
+          tenetur, voluptates, hic illum dolor aut nihil, non aspernatur sunt
+          modi cum. Iste hic quisquam magni. Amet ab magnam eveniet molestias!
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo
+          tenetur, voluptates, hic illum dolor aut nihil, non aspernatur sunt
+          modi cum. Iste hic quisquam magni. Amet ab magnam eveniet molestias!
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo
+          tenetur, voluptates, hic illum dolor aut nihil, non aspernatur sunt
+          modi cum. Iste hic quisquam magni. Amet ab magnam eveniet molestias!
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

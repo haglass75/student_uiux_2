@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <ul id="fruitList">
+      <!-- js출력 -->
+       
+    </ul>
+    <script>
+      const fruitList = document.querySelector("#fruitList");
+      // console.log(fruitList);
+      const fruits = ["사과", "바나나", "포도", "복숭아", "자두"];
+      // fruits.forEach(function(fruit , index){
+      //     // console.log(item);
+      //     // console.log(index);
+      //     console.log(`${index + 1}번 과일은 : ${fruit} `);
+      // })
+      fruits.forEach(function(fruit , index){
+        // console.log(fruit);
+        // console.log(index);
+        fruitList.innerHTML += `<li>${fruit}</li>`
+        
+      });
+      
+    </script>
+  </body>
+</html>

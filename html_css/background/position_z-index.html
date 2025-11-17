@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>z-index</title>
+    <style>
+        .box{
+            width: 100px;
+            height: 100px;
+        }
+        .red-box{
+            position: relative;
+            z-index: 2;
+            background-color: red;
+        }
+        .green-box{
+            position: absolute;
+            top: 20px;
+            left:20px;
+            background-color: green;
+        }
+        .blue-box{
+            position: absolute;
+            top: 30px;
+            z-index: 1;
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+     <div class="box red-box"></div>
+    <div class="box green-box"></div>
+    <div class="box blue-box"></div>
+</body>
+</html>

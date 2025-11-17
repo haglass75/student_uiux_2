@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>position속성</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .box {
+        /* position: relative; */
+        width: 200px;
+        height: 200px;
+        border: 1px solid #333;
+      }
+      #red-box {
+        background-color: red;
+      }
+      #green-box {
+        background-color: rgb(34, 221, 46);
+      }
+      #blue-box {
+        background-color: rgb(183, 186, 247);
+      }
+      .box1 {
+        width: 50px;
+        height: 50px;
+        background-color: aliceblue;
+      }
+      #box1-1{
+        position: absolute;
+        bottom: 0px;
+        right: 0px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box" id="red-box">
+      <div class="box1" id="box1-1">자식1</div>
+    </div>
+    <div class="box" id="green-box">
+      <div class="box1" id="box1-2">자식2</div>
+    </div>
+    <div class="box" id="blue-box">
+      <div class="box1" id="box1-3">자식3</div>
+    </div>
+  </body>
+</html>

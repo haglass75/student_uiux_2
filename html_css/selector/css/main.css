@@ -1,0 +1,29 @@
+@charset "utf-8";
+/* 전체 선택자 */
+*{
+ color: blue;   
+ font-size: 14px;
+}
+/* 태그 선택자 */
+h1{
+    color: red;
+}
+p{
+    color: brown;
+background-color: antiquewhite;
+}
+/* 아이디 선택자 */
+#title{
+    color: blueviolet;
+}
+/* 클래스 선택자 */
+.red{
+background-color: aquamarine;
+}
+.blue{
+    background-color: red;
+}
+/* 기본 속성 선택자 */
+a[target]{
+    color: red;
+}
